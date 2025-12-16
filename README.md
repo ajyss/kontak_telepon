@@ -10,13 +10,13 @@
 
 **Mata Kuliah**   : REKAYASA PERANGAKAT LUNAK 
 
-**Dosen Pengampu**: Karina Imelda, S. Kom., M.Kom  \
+**Dosen Pengampu**: Karina Imelda, S. Kom., M.Kom  
 
 **Nama Mahasiswa**: Muhammad Aziz Tri Rmadhan 
- 
+
 **NIM**           : 312410380 
 
-**Kelas**         : TI.24.A3  \
+**Kelas**         : TI.24.A3  
 
 ---
 
