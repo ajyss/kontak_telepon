@@ -4,14 +4,14 @@
 
 ## 🏫 Identitas Akademik
 
-**Nama Kampus**   : *(Isi Nama Kampus)*  
-**Program Studi** : *(Isi Program Studi)*  
-**Mata Kuliah**   : *(Isi Mata Kuliah)*  
-**Dosen Pengampu**: *(Isi Nama Dosen)*  \
+**Nama Kampus**   : UNIVERSITAS PELITA BANGSA 
+**Program Studi** : TEKNIK INFORMATIKA 
+**Mata Kuliah**   : REKAYASA PERANGAKAT LUNAK 
+**Dosen Pengampu**: Karina Imelda, S. Kom., M.Kom  \
 
-**Nama Mahasiswa**: *(Isi Nama Anda)*  
-**NIM**           : *(Isi NIM)*  
-**Kelas**         : *(Isi Kelas)*  \
+**Nama Mahasiswa**: Muhammad Aziz Tri Rmadhan  
+**NIM**           : 312410380 
+**Kelas**         : TI.24.A3  \
 
 ---
 
