@@ -5,12 +5,17 @@
 ## 🏫 Identitas Akademik
 
 **Nama Kampus**   : UNIVERSITAS PELITA BANGSA 
+
 **Program Studi** : TEKNIK INFORMATIKA 
+
 **Mata Kuliah**   : REKAYASA PERANGAKAT LUNAK 
+
 **Dosen Pengampu**: Karina Imelda, S. Kom., M.Kom  \
 
-**Nama Mahasiswa**: Muhammad Aziz Tri Rmadhan  
+**Nama Mahasiswa**: Muhammad Aziz Tri Rmadhan 
+ 
 **NIM**           : 312410380 
+
 **Kelas**         : TI.24.A3  \
 
 ---
